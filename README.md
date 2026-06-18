@@ -11,16 +11,12 @@ Dataset
 Dataset Name: Iris Dataset
 Total Records: 150
 Features:
-• 
-• 
-• 
-• 
 Sepal Length (cm)
 Sepal Width (cm)
 Petal Length (cm)
 Petal Width (cm)
 Target Variable:
-• 
+
 Flower Name
 Species Included:
 • 
